@@ -1,0 +1,4 @@
+{
+  "release": "{\"version\":\"1.1.0\",\"android_code\":2,\"notes\":{\"tr\":\"Pencereyi telefonun ekranına göre yatay veya dikey yapma, baştan yazılan dokunmatik yüzey, yayında görünen sağ tık menüleri ve otomatik güncelleme.\",\"en\":\"Reshape the window to landscape or portrait to match the phone, a rewritten trackpad, context menus visible in the stream, and automatic updates.\"},\"windows_setup\":{\"name\":\"WinCastStudio-1.1.0-setup.exe\",\"size\":6118345,\"sha256\":\"e729fd69403bf99e3689de2df88aa0e5f68970565027023a4aa5440d729b8061\"},\"windows_portable\":{\"name\":\"WinCastStudio-1.1.0-portable.exe\",\"size\":18112512,\"sha256\":\"9a182e5e1390d3070a90db3011f9bd4e10cd6fcb4f9ce0af3e83bb0b8c0f0ed7\"},\"android\":{\"name\":\"WinCast-1.1.0.apk\",\"size\":1896325,\"sha256\":\"99138eee3268716d1e7c1a10158898e802fa12bb94ebb03e47c3529dbc33f3ee\"}}",
+  "signature": "D5pN8oi8mUWnSqo6skOr6sZ1UOaKr2RkRRPz4Jm-wfArC_BGD3Ri1HW1s9fGN5sZD-twpB9VmjRGQ4bRb2ZiBA"
+}
